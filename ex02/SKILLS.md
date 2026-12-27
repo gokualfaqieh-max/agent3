@@ -45,16 +45,4 @@ Without the client data passed into the prompt, the AI would fall back on a gene
 
 ---
 
-## Three Clients No Excuses
-<!--
-    Fill this in after Exercise 03.
-    Which client was hardest and what you added to the system prompt go in README.md.
--->
 
-**How the AI handled the uncertainty, and whether the email still felt natural (2 sentences):**
-(your answer)
-
-**3 tips for personalized content from data:**
-1. (tip one)
-2. (tip two)
-3. (tip three)
